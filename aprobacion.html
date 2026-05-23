@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+  <title>BHD – Internet Banking</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      min-height: 100vh;
+      /* Fondo verde claro uniforme */
+      background-color: #e8f5e9; 
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 430px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background-color: #e8f5e9;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .content {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 0 24px;
+      text-align: center;
+    }
+
+    .logo-wrap {
+      margin-bottom: 30px;
+    }
+
+    .logo-wrap img {
+      height: 90px;
+      width: auto;
+    }
+
+    /* Cuadro blanco para el contenido principal */
+    .info-card {
+      background: #ffffff;
+      padding: 35px 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+      width: 100%;
+    }
+
+    .title-banner {
+      margin-bottom: 30px;
+    }
+
+    .title-banner h1 {
+      font-size: 1.15rem;
+      color: #333;
+      line-height: 1.4;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .subtitle-banner {
+      font-size: 0.9rem;
+      color: #666;
+      line-height: 1.5;
+      font-weight: 500;
+    }
+
+    .emoji-anim {
+      display: inline-block;
+      font-size: 2rem;
+      margin-bottom: 15px;
+      animation: heartbeat 1.5s ease-in-out infinite;
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      14% { transform: scale(1.15); }
+      28% { transform: scale(1); }
+      42% { transform: scale(1.15); }
+      70% { transform: scale(1); }
+    }
+
+    .btn-comenzar {
+      width: 100%;
+      padding: 18px;
+      background: linear-gradient(135deg, #4caf50, #43a047);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 4px 18px rgba(76, 175, 80, 0.3);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-comenzar:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 22px rgba(76, 175, 80, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="content">
+    <div class="logo-wrap">
+      <img src="https://ibp.bhd.com.do/assets/img/logo-bhd.svg" alt="BHD Logo" />
+    </div>
+
+    <div class="info-card">
+      <div class="title-banner">
+        <div class="emoji-anim">✅</div>
+        <h1>¡Felicidades! Eres beneficiario de nuestros créditos BHD Apruébalo y solicita el monto de tu preferencia al final del proceso.</h1>
+
+        <p class="subtitle-banner">
+          Para confirmar que eres tú y aprobar el crédito debes tener tu tarjeta de claves a la mano.
+        </p>
+      </div>
+
+      <button class="btn-comenzar" onclick="window.location.href='cordenadas1.html'">
+        Aceptar Crédito
+      </button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
